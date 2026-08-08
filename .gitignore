@@ -1,0 +1,9 @@
+.DS_Store
+*.class
+out/
+*.db
+*.db-journal
+*.log
+.env
+.env.*
+*.md

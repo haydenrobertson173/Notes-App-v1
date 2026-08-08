@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset = "UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <title>Notes Display</title>
+    </head>
+
+    <body class="bg-gray-100 p-10 min-h-screen flex flex-col justify-center items-center font-mono">
+        <div id="notes-display-header-cont" class = "grid gap-6">
+            <div id="user-greeting-cont">
+                <!-- <h2>Hello User!</h2> -->
+            </div>
+        </div>
+
+        <div id="notes-display-notes-cont" class="w-80 h-96 overflow-y-auto bg-gray-300 my-4 rounded-lg shadow">
+
+        </div>
+
+        <div class="flex gap-2">
+            <div>
+                <button id="create-note-btn"
+                    class="bg-green-500 hover:bg-green-600 text-white font-semibold px-4 py-2 rounded-lg shadow">
+                    Create Note
+                </button>
+            </div>
+        
+            <div>
+                <button id="logout-btn"
+                    class="bg-red-500 hover:bg-red-600 text-white font-semibold px-4 py-2 rounded-lg shadow">
+                    Logout
+                </button>
+            </div>
+        </div>
+        <div id="modal-overlay" class="hidden fixed inset-0 bg-black/50 flex items-center justify-center z-50">
+            <div class="bg-white p-6 rounded-xl shadow w-full max-w-lg flex flex-col gap-4">
+
+                <input
+                    id="edit-note-title-input"
+                    type="text"
+                    class="border border-gray-300 rounded-lg p-3"
+                    autocomplete="off"
+                >
+
+                <textarea
+                    id="edit-note-body-input"
+                    rows="10"
+                    class="border border-gray-300 rounded-lg p-3 resize-none"
+                ></textarea>
+
+                <button
+                    id="edit-save-note-btn"
+                    class="bg-black text-white rounded-lg py-3 hover:opacity-80 transition"
+                >
+                    Save
+                </button>
+
+                 <button
+                    id="edit-back-note-btn"
+                    class="bg-black text-white rounded-lg py-3 hover:opacity-80 transition"
+                >
+                    Back
+                </button>
+
+            </div>
+        </div>
+        
+        <script src="notes-display.js"></script>
+    </body>
+</html>

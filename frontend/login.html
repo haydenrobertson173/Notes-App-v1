@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset = "UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <title>Login</title>
+    </head>
+
+    <body class="bg-gray-100 p-10">
+        <!--login input container-->
+        <h1 class="text-center text-4xl font-bold font-mono">Notes.v1 Login</h1>
+        <div class="flex flex-col gap-4">
+            <div id="login-input-cont" class="flex flex-col gap-2">
+                <label for="username-input" class="font-mono">Username</label>
+                <input id="username-input" type="text" class="border rounded px-3 w-48" >
+
+                <label for="password-input" class="font-mono">Password</label>
+                <input id="password-input" type="password" class="border rounded px-3 w-48">
+            </div>
+
+            <!--create acct/login buttons-->
+            <div id="login-button-cont" class="gap-2 justify-between">
+                <button id="create-acct-btn" class="text-white px-4 py-2 rounded bg-blue-500 font-mono">Create Account</button>
+                <button id="login-btn" class="text-white px-4 py-2 rounded bg-green-500 font-mono">Login</button>
+            </div>
+        </div>
+        
+        <script src="login.js"></script>
+    </body>
+</html>

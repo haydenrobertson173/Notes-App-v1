@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Add Note</title>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex justify-center items-center font-mono">
+
+    <div class="bg-white p-6 rounded-xl shadow w-full max-w-lg flex flex-col gap-4">
+
+        <input
+            id="new-note-title-input"
+            type="text"
+            placeholder="Title"
+            class="border border-gray-300 rounded-lg p-3"
+            autocomplete="off"
+        >
+
+        <textarea
+            id="new-note-body-input"
+            placeholder="Write your note..."
+            rows="10"
+            class="border border-gray-300 rounded-lg p-3 resize-none"
+        ></textarea>
+
+        <button
+            id="save-note-btn"
+            class="bg-black text-white rounded-lg py-3 hover:opacity-80 transition"
+        >
+            Save Note
+        </button>
+
+    </div>
+
+    <script src="create-note.js"></script>
+</body>
+</html>
